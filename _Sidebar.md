@@ -13,3 +13,5 @@
 
 * [인터페이스 작성 방법](https://github.com/Tmaxsoft-Compiler/OFASM-Analyze-Manual/wiki/인터페이스-작성-방법)
 * [OFASM 디버깅](https://github.com/Tmaxsoft-Compiler/OFASM-Analyze-Manual/wiki/OFASM-디버깅)
+* [컴파일 에러 대처 방법](https://github.com/Tmaxsoft-Compiler/OFASM-Analyze-Manual/wiki/컴파일-에러-대처-방법)
+* [OFASM 지원 명령어](https://github.com/Tmaxsoft-Compiler/OFASM-Analyze-Manual/wiki/OFASM-지원-명령어)
